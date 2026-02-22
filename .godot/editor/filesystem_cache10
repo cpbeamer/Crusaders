@@ -1,0 +1,7 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1771798602
+::res://scenes/::1771798527
+main.tscn::PackedScene::103034896815817::1771798527::0::1::::<><><>0<>0<><>::uid://cx6i4m3wvpn3v::::res://scenes/player.tscn
+player.tscn::PackedScene::6451718679965147017::1771798525::0::1::::<><><>0<>0<><>::res://scripts/player.gd
+::res://scripts/::1771798506
+player.gd::GDScript::7150655198679450420::1771798506::0::1::::<>CharacterBody3D<><>0<>0<><>::
